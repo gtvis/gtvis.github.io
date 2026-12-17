@@ -2,11 +2,11 @@
 alias: yuhanwang
 name: Yuhan Wang
 lab: VA Lab
-degree_level: PhD
+degree_level: MS
 major: HCC
 research_interests:
     - Visualization
-    - HCI
+    - Learning science
     - Sensemaking
 faculty_advisor:
     - Alex Endert
