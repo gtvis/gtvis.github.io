@@ -17,4 +17,5 @@ graduation_year: 2026
 graduation_semester: Spring
 twitter: https://twitter.com/SeongminLeee
 website: https://seongmin.xyz
+role: Machine Learning Engineer, Adobe
 ---
