@@ -13,6 +13,8 @@ name: Seongmin Lee
 research_interests:
 - Machine Learning
 - Visualization
+graduation_year: 2026
+graduation_semester: Spring
 twitter: https://twitter.com/SeongminLeee
 website: https://seongmin.xyz
 ---
